@@ -1,9 +1,9 @@
 # Projet de Classification de Tweets — Jessica
 
-## 👤 Auteur : 
+## Auteur : 
 **Jessica SIGNE**  
-📧 Email : jessicasigne44@gmail.com  
-📅 Date : Juillet 2025 
+Email : jessicasigne44@gmail.com  
+Date : Juillet 2025 
 Étudiante en Master 1 Data Science à YNOV Campus
 
 GitHub : https://github.com/JessicaSigne/tweet_project_test_unitaire.git
